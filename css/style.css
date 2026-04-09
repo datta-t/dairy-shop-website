@@ -1,0 +1,8 @@
+.carousel-img {
+  height: 400px;        /* change height here */
+  object-fit: cover;   /* keeps image ratio, no stretch */
+}
+.carousel-img {
+  height: 60vh;
+  object-fit: cover;
+}
